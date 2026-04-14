@@ -22,6 +22,7 @@ public class Main {
         verb = scanner.next();
 
         System.out.print("Enter an animal: ");
+
         animal = scanner.next();
 
         System.out.println();
